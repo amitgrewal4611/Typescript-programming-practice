@@ -1,4 +1,6 @@
-function replace(input:string, newword:string ,oldword:string):string{
-    return input.replace(oldword,newword);
+function replace(input:string, oldWord:string ,newWord:string):string{
+    
+    return input.replace(newWord,oldWord);
 }
+
 console.log(replace("amit kumar", "kumar","grewal"));

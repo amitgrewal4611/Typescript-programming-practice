@@ -11,4 +11,5 @@ function checkword(value1 : string , value2 : string){
         console.log("The word is not present ")
     }
 }
+
 checkword("my name iS amit" , "IS");
