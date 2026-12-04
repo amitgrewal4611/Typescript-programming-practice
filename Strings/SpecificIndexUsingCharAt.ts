@@ -6,7 +6,7 @@ function indexing( value1 : string , value2 : number){
     else {
         console.log ("invalid number")
     }
-
+    
 }
 
 indexing("amit", 4);

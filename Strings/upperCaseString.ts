@@ -1,5 +1,5 @@
 function Uppercase(value1 : string){
-    console.log
+      console.log
         (value1.toUpperCase())
     
 }
