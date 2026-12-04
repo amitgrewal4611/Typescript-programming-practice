@@ -1,4 +1,4 @@
-function findlength(value1 :string){
+function findLength(value1 :string){
 
     if(value1.length > 5){
         console.log("length of the string is " + value1.length)
